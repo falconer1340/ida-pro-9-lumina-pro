@@ -1,0 +1,7 @@
+{
+  "package": "ida-pro-9-lumina-pro",
+  "target": "IDA Pro 9.0 Hex-Rays Decompiler Scripts, BinDiff & SigMaker",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "ca763a"
+}
